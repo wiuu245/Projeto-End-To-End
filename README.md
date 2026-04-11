@@ -1,1 +1,1 @@
-# Projeto-End-To-End
+Este projeto demonstra a construção de um pipeline de dados completo para a gestão de estoque de materiais de impressão 3D. O fluxo abrange desde a estruturação de dados brutos e armazenamento em banco de dados relacional até a análise exploratória e visualização de insights.
